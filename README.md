@@ -85,6 +85,6 @@ TRADO makes algo trading simple. A signal comes in, and our software places the 
 
 Building an exchange, a broker, a strategy or a trading product? Let's talk.
 
-**Email:** [shubhendra@trado.trade](mailto:shubhendra@trado.trade) · **TRADO support (WhatsApp):** [+91 92530 69040](https://wa.me/919253069040)
+**Email:** [ceo@trado.trade](mailto:ceo@trado.trade) · **TRADO support (WhatsApp):** [+91 92530 69040](https://wa.me/919253069040)
 
 <sub>Trading involves risk. TRADO provides software, not investment advice, and does not guarantee returns.</sub>
