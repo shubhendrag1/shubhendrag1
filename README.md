@@ -84,7 +84,7 @@ TRADO is an algo trading and AI automation platform for the Indian and crypto de
 
 | Year | Milestone |
 |---|---|
-| **2023** | Founded TRADO and raised a pre-seed round of about $150K, backed by 100X.VC |
+| **2023** | Founded TRADO and raised a pre-seed round of about $125K, backed by 100X.VC |
 | **2021** | Graduated from IIT Ropar · Delegate, HPAIR Harvard Conference |
 | **2020** | Head of Startup Conclave, Advitiya, IIT Ropar · Flipkart GRiD 2.0, Top 20 in Round 1 |
 | **2019** | Started Zynix Technoking · Contingent Leader, Inter-IIT Tech Meet · Robotics Club Representative, IIT Ropar · Featured in HuffPost's "Punjab's Young Tech Founders" |
