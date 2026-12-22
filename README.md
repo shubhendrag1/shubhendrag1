@@ -8,7 +8,8 @@
 
 **I build the systems that turn a trading idea into a live order.**
 
-[![TRADO](https://img.shields.io/badge/www.trado.trade-4B1FD6?style=for-the-badge)](https://www.trado.trade)
+[![Website](https://img.shields.io/badge/shubhendragautam.com-4B1FD6?style=for-the-badge)](https://shubhendragautam.com)
+[![TRADO](https://img.shields.io/badge/www.trado.trade-0D0B1F?style=for-the-badge)](https://www.trado.trade)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0D0B1F?style=for-the-badge)](https://www.linkedin.com/in/shubhendragautam/)
 [![X](https://img.shields.io/badge/X-0D0B1F?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Shubhendra_07)
 [![YouTube](https://img.shields.io/badge/YouTube-0D0B1F?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Trado_Trade)
@@ -21,23 +22,31 @@
 
 ## About me
 
-- **Founder & CEO of [TRADO](https://www.trado.trade)**, an algo trading technology company backed by [100X.VC](https://100x.vc/)
+- **Founder & CEO of [TRADO](https://www.trado.trade)**, an algo trading and AI automation platform for the Indian and crypto derivatives markets, backed by [100X.VC](https://100x.vc/)
+- My story, photos and writing are on **[shubhendragautam.com](https://shubhendragautam.com)**
 - **B.Tech in Electrical Engineering, IIT Ropar** (2017–2021)
 - Built 150+ TradingView indicators, 50+ strategies and 50+ MetaTrader 5 trading bots
 - Started in robotics, drones and IoT, and now work on real-time trading systems
 
 ## What I'm building at TRADO
 
-TRADO makes algo trading simple. A signal comes in, and our software places the order in the trader's own exchange account. We are not an exchange, a broker or a custodian.
+TRADO is an algo trading and AI automation platform for the Indian and crypto derivatives markets. Traders create, backtest and automate strategies without code, and orders are placed with low latency in the trader's own account. We are a technology provider, not an exchange, a broker or a custodian.
 
 | Product | What it does |
 |---|---|
-| [**Connect by TRADO**](https://connect.trado.trade) | TradingView automation, ready strategies and copy trading on CoinDCX. Official partner of CoinDCX. |
-| [**TRADO × WazirX**](https://wazirx.trado.trade) | Futures automation for WazirX users. |
-| [**Strategy Lab**](https://algo.trado.trade) | Build and backtest trading strategies. Coming soon. |
-| **TRADO Terminal** | Our first product, launched in 2023 for Indian derivatives traders. |
+| [**Strategy Lab**](https://algo.trado.trade) | AI-powered, no-code platform to create, backtest and automate crypto futures strategies. |
+| [**Connect by TRADO**](https://connect.trado.trade) | Algo and API trading on CoinDCX: ready strategies, an algo marketplace and a copy trading feature. Official automation and API trading partner of CoinDCX. |
+| [**TRADO × WazirX**](https://wazirx.trado.trade) | Futures automation and API trading for WazirX users. Official partner of WazirX. |
+| [**TRADO Terminal**](https://www.trado.trade) | Low-latency trading and scalping terminal for Indian derivatives traders. Our first product, launched in 2023. |
 
 **6,000+ traders signed up · 2 million+ orders placed**
+
+## Writing
+
+- [Backtest before you automate](https://shubhendragautam.com/writing/backtest-before-you-automate/)
+- [The costs that decide a crypto futures strategy](https://shubhendragautam.com/writing/costs-that-decide-a-crypto-futures-strategy/)
+- [Overfitting: when a strategy memorises the past](https://shubhendragautam.com/writing/overfitting-when-a-strategy-memorises-the-past/)
+- [All writing](https://shubhendragautam.com/writing/)
 
 ## Tech stack
 
